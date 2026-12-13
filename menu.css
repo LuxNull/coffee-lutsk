@@ -1,0 +1,142 @@
+body{
+    background: antiquewhite;
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.header{
+    background-color: #8D6E63;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    transition: 1s ease;
+    border-radius: 20px;
+    border: none;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.header p{
+    font-size: 30px;
+    font-weight: bold;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.header a{
+    position: absolute;
+    right: 30px;
+    display: flex;
+    background-color: white;
+    border-radius: 20px;
+    border: none;
+    margin-left: 100px;
+    color: black;
+    padding: 8px 20px;
+    border-color: black;
+    border-style: solid;
+    text-decoration: none;
+    transition: 1s;
+}
+
+.header a:hover{
+    background-color: #5D4037;
+    color: whitesmoke;
+}
+
+.menu_drinks{
+    background-color: #5D4037;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+    border-radius: 15px;
+    margin: 30px 50px;
+}
+
+.menu_drinks h2{
+    margin: 0;
+    padding: 5px 0;
+    font-size: 32px;
+}
+
+.menu_drinks p{
+    margin: 0;
+    font-size: 18px;
+    max-width: 800px;
+    margin: auto;
+}
+
+main{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    background-color: white;
+    border-radius: 15px;
+    max-width: 280px;
+    width: 100%;
+    border: none;
+    transition: 1s;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+}
+
+.container:hover{
+    transform: translateY(8px);
+    box-shadow: 0 15px 30px rgba(93, 64, 55, 0.2);
+}
+
+.price{
+    padding-top: 10px;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.description{
+    color: gray;
+    font-size: 14px; 
+    margin-top: -10px;
+}
+
+.menu_food{
+    background-color: #5D4037;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+    border-radius: 15px;
+    margin: 30px 50px;
+}
+
+.food_grid{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.footer{
+    margin-top: 30px;
+    background-color: #5D4037;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 75px;
+    color: white;
+    border: none;
+    border-radius: 25px;
+}
+
+a:focus-visible, button:focus-visible, input:focus-visible{
+    outline: 3px solid #8D6E63;
+    outline-offset: 3px;
+    border-radius: 5px;
+}
